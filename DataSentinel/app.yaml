@@ -1,0 +1,20 @@
+command: ['streamlit','run','app.py','--server.address=0.0.0.0','--server.port=8000']
+env:
+  - name: DATABRICKS_HTTP_PATH
+    value: /sql/1.0/warehouses/26f849266b4f6c54
+  - name: DATASENTINEL_ALLOWED_SCHEMAS
+    value: samples.nyctaxi,samples.tpch,workspace.uploads
+  - name: SMTP_HOST
+    value: ''
+  - name: SMTP_PORT
+    value: '587'
+  - name: SMTP_USER
+    value: ''
+  - name: SMTP_PASSWORD
+    value: ''
+  - name: SMTP_FROM
+    value: ''
+  - name: XAI_API_KEY
+    value: ''
+  - name: XAI_MODEL
+    value: grok-3
